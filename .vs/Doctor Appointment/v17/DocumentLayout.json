@@ -1,0 +1,362 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\anayr\\Downloads\\DoctorAppointmentApi-main\\DoctorAppointmentApi-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F7E26C-1016-4644-B37E-A2812B02313A}|Doctor Appointment\\Doctor Appointment.csproj|c:\\users\\anayr\\downloads\\doctorappointmentapi-main\\doctorappointmentapi-main\\doctor appointment\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4F7E26C-1016-4644-B37E-A2812B02313A}|Doctor Appointment\\Doctor Appointment.csproj|solutionrelative:doctor appointment\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F7E26C-1016-4644-B37E-A2812B02313A}|Doctor Appointment\\Doctor Appointment.csproj|c:\\users\\anayr\\downloads\\doctorappointmentapi-main\\doctorappointmentapi-main\\doctor appointment\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4F7E26C-1016-4644-B37E-A2812B02313A}|Doctor Appointment\\Doctor Appointment.csproj|solutionrelative:doctor appointment\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F7E26C-1016-4644-B37E-A2812B02313A}|Doctor Appointment\\Doctor Appointment.csproj|c:\\users\\anayr\\downloads\\doctorappointmentapi-main\\doctorappointmentapi-main\\doctor appointment\\controllers\\patientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4F7E26C-1016-4644-B37E-A2812B02313A}|Doctor Appointment\\Doctor Appointment.csproj|solutionrelative:doctor appointment\\controllers\\patientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F7E26C-1016-4644-B37E-A2812B02313A}|Doctor Appointment\\Doctor Appointment.csproj|c:\\users\\anayr\\downloads\\doctorappointmentapi-main\\doctorappointmentapi-main\\doctor appointment\\controllers\\slotcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4F7E26C-1016-4644-B37E-A2812B02313A}|Doctor Appointment\\Doctor Appointment.csproj|solutionrelative:doctor appointment\\controllers\\slotcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F7E26C-1016-4644-B37E-A2812B02313A}|Doctor Appointment\\Doctor Appointment.csproj|c:\\users\\anayr\\downloads\\doctorappointmentapi-main\\doctorappointmentapi-main\\doctor appointment\\jwthelper\\jwttokengenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4F7E26C-1016-4644-B37E-A2812B02313A}|Doctor Appointment\\Doctor Appointment.csproj|solutionrelative:doctor appointment\\jwthelper\\jwttokengenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F7E26C-1016-4644-B37E-A2812B02313A}|Doctor Appointment\\Doctor Appointment.csproj|c:\\users\\anayr\\downloads\\doctorappointmentapi-main\\doctorappointmentapi-main\\doctor appointment\\controllers\\appointmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4F7E26C-1016-4644-B37E-A2812B02313A}|Doctor Appointment\\Doctor Appointment.csproj|solutionrelative:doctor appointment\\controllers\\appointmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F7E26C-1016-4644-B37E-A2812B02313A}|Doctor Appointment\\Doctor Appointment.csproj|c:\\users\\anayr\\downloads\\doctorappointmentapi-main\\doctorappointmentapi-main\\doctor appointment\\controllers\\doctorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4F7E26C-1016-4644-B37E-A2812B02313A}|Doctor Appointment\\Doctor Appointment.csproj|solutionrelative:doctor appointment\\controllers\\doctorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F7E26C-1016-4644-B37E-A2812B02313A}|Doctor Appointment\\Doctor Appointment.csproj|c:\\users\\anayr\\downloads\\doctorappointmentapi-main\\doctorappointmentapi-main\\doctor appointment\\models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4F7E26C-1016-4644-B37E-A2812B02313A}|Doctor Appointment\\Doctor Appointment.csproj|solutionrelative:doctor appointment\\models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F7E26C-1016-4644-B37E-A2812B02313A}|Doctor Appointment\\Doctor Appointment.csproj|c:\\users\\anayr\\downloads\\doctorappointmentapi-main\\doctorappointmentapi-main\\doctor appointment\\models\\slot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4F7E26C-1016-4644-B37E-A2812B02313A}|Doctor Appointment\\Doctor Appointment.csproj|solutionrelative:doctor appointment\\models\\slot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F7E26C-1016-4644-B37E-A2812B02313A}|Doctor Appointment\\Doctor Appointment.csproj|c:\\users\\anayr\\downloads\\doctorappointmentapi-main\\doctorappointmentapi-main\\doctor appointment\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4F7E26C-1016-4644-B37E-A2812B02313A}|Doctor Appointment\\Doctor Appointment.csproj|solutionrelative:doctor appointment\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F7E26C-1016-4644-B37E-A2812B02313A}|Doctor Appointment\\Doctor Appointment.csproj|c:\\users\\anayr\\downloads\\doctorappointmentapi-main\\doctorappointmentapi-main\\doctor appointment\\doctor appointment.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A4F7E26C-1016-4644-B37E-A2812B02313A}|Doctor Appointment\\Doctor Appointment.csproj|solutionrelative:doctor appointment\\doctor appointment.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F7E26C-1016-4644-B37E-A2812B02313A}|Doctor Appointment\\Doctor Appointment.csproj|c:\\users\\anayr\\downloads\\doctorappointmentapi-main\\doctorappointmentapi-main\\doctor appointment\\models\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4F7E26C-1016-4644-B37E-A2812B02313A}|Doctor Appointment\\Doctor Appointment.csproj|solutionrelative:doctor appointment\\models\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F7E26C-1016-4644-B37E-A2812B02313A}|Doctor Appointment\\Doctor Appointment.csproj|c:\\users\\anayr\\downloads\\doctorappointmentapi-main\\doctorappointmentapi-main\\doctor appointment\\models\\useraccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4F7E26C-1016-4644-B37E-A2812B02313A}|Doctor Appointment\\Doctor Appointment.csproj|solutionrelative:doctor appointment\\models\\useraccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F7E26C-1016-4644-B37E-A2812B02313A}|Doctor Appointment\\Doctor Appointment.csproj|c:\\users\\anayr\\downloads\\doctorappointmentapi-main\\doctorappointmentapi-main\\doctor appointment\\models\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4F7E26C-1016-4644-B37E-A2812B02313A}|Doctor Appointment\\Doctor Appointment.csproj|solutionrelative:doctor appointment\\models\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F7E26C-1016-4644-B37E-A2812B02313A}|Doctor Appointment\\Doctor Appointment.csproj|c:\\users\\anayr\\downloads\\doctorappointmentapi-main\\doctorappointmentapi-main\\doctor appointment\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A4F7E26C-1016-4644-B37E-A2812B02313A}|Doctor Appointment\\Doctor Appointment.csproj|solutionrelative:doctor appointment\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F7E26C-1016-4644-B37E-A2812B02313A}|Doctor Appointment\\Doctor Appointment.csproj|c:\\users\\anayr\\downloads\\doctorappointmentapi-main\\doctorappointmentapi-main\\doctor appointment\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4F7E26C-1016-4644-B37E-A2812B02313A}|Doctor Appointment\\Doctor Appointment.csproj|solutionrelative:doctor appointment\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F7E26C-1016-4644-B37E-A2812B02313A}|Doctor Appointment\\Doctor Appointment.csproj|c:\\users\\anayr\\downloads\\doctorappointmentapi-main\\doctorappointmentapi-main\\doctor appointment\\dto\\responsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4F7E26C-1016-4644-B37E-A2812B02313A}|Doctor Appointment\\Doctor Appointment.csproj|solutionrelative:doctor appointment\\dto\\responsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F7E26C-1016-4644-B37E-A2812B02313A}|Doctor Appointment\\Doctor Appointment.csproj|c:\\users\\anayr\\downloads\\doctorappointmentapi-main\\doctorappointmentapi-main\\doctor appointment\\migrations\\20251121121335_addedauthentication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4F7E26C-1016-4644-B37E-A2812B02313A}|Doctor Appointment\\Doctor Appointment.csproj|solutionrelative:doctor appointment\\migrations\\20251121121335_addedauthentication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F7E26C-1016-4644-B37E-A2812B02313A}|Doctor Appointment\\Doctor Appointment.csproj|c:\\users\\anayr\\downloads\\doctorappointmentapi-main\\doctorappointmentapi-main\\doctor appointment\\migrations\\20251123170401_addedadminloginendpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4F7E26C-1016-4644-B37E-A2812B02313A}|Doctor Appointment\\Doctor Appointment.csproj|solutionrelative:doctor appointment\\migrations\\20251123170401_addedadminloginendpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F7E26C-1016-4644-B37E-A2812B02313A}|Doctor Appointment\\Doctor Appointment.csproj|c:\\users\\anayr\\downloads\\doctorappointmentapi-main\\doctorappointmentapi-main\\doctor appointment\\migrations\\20251122085114_firstmigrationupdated.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4F7E26C-1016-4644-B37E-A2812B02313A}|Doctor Appointment\\Doctor Appointment.csproj|solutionrelative:doctor appointment\\migrations\\20251122085114_firstmigrationupdated.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4F7E26C-1016-4644-B37E-A2812B02313A}|Doctor Appointment\\Doctor Appointment.csproj|c:\\users\\anayr\\downloads\\doctorappointmentapi-main\\doctorappointmentapi-main\\doctor appointment\\migrations\\20251123091009_addedtokengeneration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4F7E26C-1016-4644-B37E-A2812B02313A}|Doctor Appointment\\Doctor Appointment.csproj|solutionrelative:doctor appointment\\migrations\\20251123091009_addedtokengeneration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppointmentController.cs",
+              "DocumentMoniker": "C:\\Users\\anayr\\Downloads\\DoctorAppointmentApi-main\\DoctorAppointmentApi-main\\Doctor Appointment\\Controllers\\AppointmentController.cs",
+              "RelativeDocumentMoniker": "Doctor Appointment\\Controllers\\AppointmentController.cs",
+              "ToolTip": "C:\\Users\\anayr\\Downloads\\DoctorAppointmentApi-main\\DoctorAppointmentApi-main\\Doctor Appointment\\Controllers\\AppointmentController.cs",
+              "RelativeToolTip": "Doctor Appointment\\Controllers\\AppointmentController.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAiwEAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T08:59:59.811Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PatientController.cs",
+              "DocumentMoniker": "C:\\Users\\anayr\\Downloads\\DoctorAppointmentApi-main\\DoctorAppointmentApi-main\\Doctor Appointment\\Controllers\\PatientController.cs",
+              "RelativeDocumentMoniker": "Doctor Appointment\\Controllers\\PatientController.cs",
+              "ToolTip": "C:\\Users\\anayr\\Downloads\\DoctorAppointmentApi-main\\DoctorAppointmentApi-main\\Doctor Appointment\\Controllers\\PatientController.cs",
+              "RelativeToolTip": "Doctor Appointment\\Controllers\\PatientController.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAYwDEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T08:58:45.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SlotController.cs",
+              "DocumentMoniker": "C:\\Users\\anayr\\Downloads\\DoctorAppointmentApi-main\\DoctorAppointmentApi-main\\Doctor Appointment\\Controllers\\SlotController.cs",
+              "RelativeDocumentMoniker": "Doctor Appointment\\Controllers\\SlotController.cs",
+              "ToolTip": "C:\\Users\\anayr\\Downloads\\DoctorAppointmentApi-main\\DoctorAppointmentApi-main\\Doctor Appointment\\Controllers\\SlotController.cs",
+              "RelativeToolTip": "Doctor Appointment\\Controllers\\SlotController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T08:59:08.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Slot.cs",
+              "DocumentMoniker": "C:\\Users\\anayr\\Downloads\\DoctorAppointmentApi-main\\DoctorAppointmentApi-main\\Doctor Appointment\\Models\\Slot.cs",
+              "RelativeDocumentMoniker": "Doctor Appointment\\Models\\Slot.cs",
+              "ToolTip": "C:\\Users\\anayr\\Downloads\\DoctorAppointmentApi-main\\DoctorAppointmentApi-main\\Doctor Appointment\\Models\\Slot.cs",
+              "RelativeToolTip": "Doctor Appointment\\Models\\Slot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T08:46:15.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "C:\\Users\\anayr\\Downloads\\DoctorAppointmentApi-main\\DoctorAppointmentApi-main\\Doctor Appointment\\Models\\Patient.cs",
+              "RelativeDocumentMoniker": "Doctor Appointment\\Models\\Patient.cs",
+              "ToolTip": "C:\\Users\\anayr\\Downloads\\DoctorAppointmentApi-main\\DoctorAppointmentApi-main\\Doctor Appointment\\Models\\Patient.cs",
+              "RelativeToolTip": "Doctor Appointment\\Models\\Patient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T08:46:03.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "JwtTokenGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\anayr\\Downloads\\DoctorAppointmentApi-main\\DoctorAppointmentApi-main\\Doctor Appointment\\JwtHelper\\JwtTokenGenerator.cs",
+              "RelativeDocumentMoniker": "Doctor Appointment\\JwtHelper\\JwtTokenGenerator.cs",
+              "ToolTip": "C:\\Users\\anayr\\Downloads\\DoctorAppointmentApi-main\\DoctorAppointmentApi-main\\Doctor Appointment\\JwtHelper\\JwtTokenGenerator.cs",
+              "RelativeToolTip": "Doctor Appointment\\JwtHelper\\JwtTokenGenerator.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T08:48:10.897Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\anayr\\Downloads\\DoctorAppointmentApi-main\\DoctorAppointmentApi-main\\Doctor Appointment\\Program.cs",
+              "RelativeDocumentMoniker": "Doctor Appointment\\Program.cs",
+              "ToolTip": "C:\\Users\\anayr\\Downloads\\DoctorAppointmentApi-main\\DoctorAppointmentApi-main\\Doctor Appointment\\Program.cs",
+              "RelativeToolTip": "Doctor Appointment\\Program.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAAIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T09:48:45.441Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\anayr\\Downloads\\DoctorAppointmentApi-main\\DoctorAppointmentApi-main\\Doctor Appointment\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "Doctor Appointment\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\anayr\\Downloads\\DoctorAppointmentApi-main\\DoctorAppointmentApi-main\\Doctor Appointment\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "Doctor Appointment\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAqwAIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T17:01:24.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\anayr\\Downloads\\DoctorAppointmentApi-main\\DoctorAppointmentApi-main\\Doctor Appointment\\DTO\\LoginDto.cs",
+              "RelativeDocumentMoniker": "Doctor Appointment\\DTO\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\anayr\\Downloads\\DoctorAppointmentApi-main\\DoctorAppointmentApi-main\\Doctor Appointment\\DTO\\LoginDto.cs",
+              "RelativeToolTip": "Doctor Appointment\\DTO\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T10:05:24.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DoctorController.cs",
+              "DocumentMoniker": "C:\\Users\\anayr\\Downloads\\DoctorAppointmentApi-main\\DoctorAppointmentApi-main\\Doctor Appointment\\Controllers\\DoctorController.cs",
+              "RelativeDocumentMoniker": "Doctor Appointment\\Controllers\\DoctorController.cs",
+              "ToolTip": "C:\\Users\\anayr\\Downloads\\DoctorAppointmentApi-main\\DoctorAppointmentApi-main\\Doctor Appointment\\Controllers\\DoctorController.cs",
+              "RelativeToolTip": "Doctor Appointment\\Controllers\\DoctorController.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAgwEMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T08:58:30.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "20251123170401_addedAdminLoginEndpoint.cs",
+              "DocumentMoniker": "C:\\Users\\anayr\\Downloads\\DoctorAppointmentApi-main\\DoctorAppointmentApi-main\\Doctor Appointment\\Migrations\\20251123170401_addedAdminLoginEndpoint.cs",
+              "RelativeDocumentMoniker": "Doctor Appointment\\Migrations\\20251123170401_addedAdminLoginEndpoint.cs",
+              "ToolTip": "C:\\Users\\anayr\\Downloads\\DoctorAppointmentApi-main\\DoctorAppointmentApi-main\\Doctor Appointment\\Migrations\\20251123170401_addedAdminLoginEndpoint.cs",
+              "RelativeToolTip": "Doctor Appointment\\Migrations\\20251123170401_addedAdminLoginEndpoint.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T17:04:01.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Doctor.cs",
+              "DocumentMoniker": "C:\\Users\\anayr\\Downloads\\DoctorAppointmentApi-main\\DoctorAppointmentApi-main\\Doctor Appointment\\Models\\Doctor.cs",
+              "RelativeDocumentMoniker": "Doctor Appointment\\Models\\Doctor.cs",
+              "ToolTip": "C:\\Users\\anayr\\Downloads\\DoctorAppointmentApi-main\\DoctorAppointmentApi-main\\Doctor Appointment\\Models\\Doctor.cs",
+              "RelativeToolTip": "Doctor Appointment\\Models\\Doctor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T08:45:24.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20251122085114_firstmigrationupdated.cs",
+              "DocumentMoniker": "C:\\Users\\anayr\\Downloads\\DoctorAppointmentApi-main\\DoctorAppointmentApi-main\\Doctor Appointment\\Migrations\\20251122085114_firstmigrationupdated.cs",
+              "RelativeDocumentMoniker": "Doctor Appointment\\Migrations\\20251122085114_firstmigrationupdated.cs",
+              "ToolTip": "C:\\Users\\anayr\\Downloads\\DoctorAppointmentApi-main\\DoctorAppointmentApi-main\\Doctor Appointment\\Migrations\\20251122085114_firstmigrationupdated.cs",
+              "RelativeToolTip": "Doctor Appointment\\Migrations\\20251122085114_firstmigrationupdated.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T08:51:15.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20251123091009_addedTokenGeneration.cs",
+              "DocumentMoniker": "C:\\Users\\anayr\\Downloads\\DoctorAppointmentApi-main\\DoctorAppointmentApi-main\\Doctor Appointment\\Migrations\\20251123091009_addedTokenGeneration.cs",
+              "RelativeDocumentMoniker": "Doctor Appointment\\Migrations\\20251123091009_addedTokenGeneration.cs",
+              "ToolTip": "C:\\Users\\anayr\\Downloads\\DoctorAppointmentApi-main\\DoctorAppointmentApi-main\\Doctor Appointment\\Migrations\\20251123091009_addedTokenGeneration.cs",
+              "RelativeToolTip": "Doctor Appointment\\Migrations\\20251123091009_addedTokenGeneration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T09:10:10.084Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UserAccount.cs",
+              "DocumentMoniker": "C:\\Users\\anayr\\Downloads\\DoctorAppointmentApi-main\\DoctorAppointmentApi-main\\Doctor Appointment\\Models\\UserAccount.cs",
+              "RelativeDocumentMoniker": "Doctor Appointment\\Models\\UserAccount.cs",
+              "ToolTip": "C:\\Users\\anayr\\Downloads\\DoctorAppointmentApi-main\\DoctorAppointmentApi-main\\Doctor Appointment\\Models\\UserAccount.cs",
+              "RelativeToolTip": "Doctor Appointment\\Models\\UserAccount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T10:19:02.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Doctor Appointment.csproj",
+              "DocumentMoniker": "C:\\Users\\anayr\\Downloads\\DoctorAppointmentApi-main\\DoctorAppointmentApi-main\\Doctor Appointment\\Doctor Appointment.csproj",
+              "RelativeDocumentMoniker": "Doctor Appointment\\Doctor Appointment.csproj",
+              "ToolTip": "C:\\Users\\anayr\\Downloads\\DoctorAppointmentApi-main\\DoctorAppointmentApi-main\\Doctor Appointment\\Doctor Appointment.csproj",
+              "RelativeToolTip": "Doctor Appointment\\Doctor Appointment.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-21T08:44:47.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Appointment.cs",
+              "DocumentMoniker": "C:\\Users\\anayr\\Downloads\\DoctorAppointmentApi-main\\DoctorAppointmentApi-main\\Doctor Appointment\\Models\\Appointment.cs",
+              "RelativeDocumentMoniker": "Doctor Appointment\\Models\\Appointment.cs",
+              "ToolTip": "C:\\Users\\anayr\\Downloads\\DoctorAppointmentApi-main\\DoctorAppointmentApi-main\\Doctor Appointment\\Models\\Appointment.cs",
+              "RelativeToolTip": "Doctor Appointment\\Models\\Appointment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T08:46:25.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\anayr\\Downloads\\DoctorAppointmentApi-main\\DoctorAppointmentApi-main\\Doctor Appointment\\Context\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Doctor Appointment\\Context\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\anayr\\Downloads\\DoctorAppointmentApi-main\\DoctorAppointmentApi-main\\Doctor Appointment\\Context\\AppDbContext.cs",
+              "RelativeToolTip": "Doctor Appointment\\Context\\AppDbContext.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAmwB0AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T08:53:38.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\anayr\\Downloads\\DoctorAppointmentApi-main\\DoctorAppointmentApi-main\\Doctor Appointment\\appsettings.json",
+              "RelativeDocumentMoniker": "Doctor Appointment\\appsettings.json",
+              "ToolTip": "C:\\Users\\anayr\\Downloads\\DoctorAppointmentApi-main\\DoctorAppointmentApi-main\\Doctor Appointment\\appsettings.json",
+              "RelativeToolTip": "Doctor Appointment\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAACRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-21T09:49:18.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\anayr\\Downloads\\DoctorAppointmentApi-main\\DoctorAppointmentApi-main\\Doctor Appointment\\DTO\\ResponseDto.cs",
+              "RelativeDocumentMoniker": "Doctor Appointment\\DTO\\ResponseDto.cs",
+              "ToolTip": "C:\\Users\\anayr\\Downloads\\DoctorAppointmentApi-main\\DoctorAppointmentApi-main\\Doctor Appointment\\DTO\\ResponseDto.cs",
+              "RelativeToolTip": "Doctor Appointment\\DTO\\ResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T10:07:51.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "20251121121335_AddedAuthentication.cs",
+              "DocumentMoniker": "C:\\Users\\anayr\\Downloads\\DoctorAppointmentApi-main\\DoctorAppointmentApi-main\\Doctor Appointment\\Migrations\\20251121121335_AddedAuthentication.cs",
+              "RelativeDocumentMoniker": "Doctor Appointment\\Migrations\\20251121121335_AddedAuthentication.cs",
+              "ToolTip": "C:\\Users\\anayr\\Downloads\\DoctorAppointmentApi-main\\DoctorAppointmentApi-main\\Doctor Appointment\\Migrations\\20251121121335_AddedAuthentication.cs",
+              "RelativeToolTip": "Doctor Appointment\\Migrations\\20251121121335_AddedAuthentication.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T12:13:35.563Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
